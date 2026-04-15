@@ -1,0 +1,12 @@
+{
+  "data_dir": "../raw_Data",
+  "output_base_dir": "../processed_data",
+  "log_dir": "./logs",
+  "ligand_types": [
+    "CSX",
+    "CMH"
+  ],
+  "use_rdkit": false,
+  "batch_size": 10,
+  "description": "PDB 数据处理管道配置文件\n\n说明：\n- data_dir: 原始数据目录（包含 CSX, CMH 等子目录）\n- output_base_dir: 处理后数据的输出基础目录\n- log_dir: 日志文件保存目录\n- ligand_types: 要处理的配体类型列表\n- use_rdkit: 是否使用 RDKit（false=使用 OpenBabel，true=使用 RDKit）\n- batch_size: 批处理时的文件数（暂未实现动态批处理）"
+}
